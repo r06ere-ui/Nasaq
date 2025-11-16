@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>إعلانات بودكاست نَسَق</title>
+  <style>
+    :root{--bg:#17201c;--panel:#17201c;--text:#ecf0ec;--muted:#a9b3a9;--brand:#1f4b36;--accent:#d9cfb9;--r:18px}
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);
+      font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,"Noto Sans Arabic",sans-serif}
+    .container{width:min(1200px,92%);margin-inline:auto}
+    header{position:sticky;top:0;z-index:10;background:linear-gradient(180deg,rgba(236,230,217,.95),rgba(236,230,217,.65));border-bottom:1px solid #e3dccd}
+    .nav{display:flex;align-items:center;gap:14px;padding:10px 0}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800;color:#0f3a2b}
+    .logo img{width:48px;height:48px;object-fit:contain;border-radius:10px;background:#E9E3D6}
+    nav a{color:#0f3a2b;text-decoration:none;padding:6px 10px;border-radius:10px}
+    nav a:hover{background:rgba(31,75,54,.18)}
+    h1{margin:18px 0 8px}
+    p.lead{color:var(--muted);margin:0 0 20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:12px 0 40px}
+    .card{background:var(--panel);border-radius:16px;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+    .card img{width:100%;height:180px;object-fit:cover;display:block}
+    .card .body{padding:12px}
+    .tag{display:inline-block;background:var(--accent);color:#1b1b1b;border-radius:999px;padding:2px 8px;font-size:12px;margin-bottom:8px}
+    .title{font-weight:800;margin:0 0 6px}
+    .actions{display:flex;gap:8px;margin-top:10px}
+    .btn{border:none;border-radius:999px;padding:8px 12px;cursor:pointer;text-decoration:none}
+    .btn-primary{background:var(--brand);color:#fff}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,.2);color:var(--text)}
+    footer{color:var(--muted);padding:40px 0;text-align:center}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <div class="logo"><img src="logo.png.png" alt="الشعار"> بودكاست نَسَق</div>
+    <nav style="margin-inline-start:auto;display:flex;gap:14px;">
+      <a href="index.html">الرئيسية</a>
+            <a href="about.html" style="background:rgba(31,75,54,.18)">من نحن</a>
+      <a href="ads.html">الإعلانات</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>إعلانات الحلقات</h1>
+  <p class="lead"></p>
+
+  <section class="grid">
+      <!-- 01 -->
+    <article class="card">
+      <img src="thumb-ep01.png.png" alt="اسرار الطب الشعبي   – الحلقة 01">
+      <div class="body">
+        <span class="tag">الحلقة 01</span>
+        <h3 class="title">اسرار الطب الشعبي </h3>
+        <p style="margin:0;color:#cfcfcf">من الطبيعة للبيت: نكشف أسرار الطب الشعبي وتجارب الناس مع العلاجات التقليدية.</p>
+        <br><br>
+        <div class="actions">
+          <a class="btn btn-primary" href="index.html#play=ep04">استمع الآن</a>
+          <a class="btn btn-ghost" href="thumb-ep01.png.png" download>تحميل الصورة</a>
+        </div>
+      </div>
+    </article>
+    <!-- 02 -->
+    <article class="card">
+      <img src="thumb-ep02.png.png" alt="ثلاثة أدوار – الحلقة 02">
+      <div class="body">
+        <span class="tag">الحلقة 02</span>
+        <h3 class="title">ثلاثة أدوار – هدف واحد</h3>
+        <p style="margin:0;color:#cfcfcf">ثلاثة أدوار هدف واحد: نستعرض التحديات والفرص في القيادة والإدارة بتجارب واقعية.</p> 
+        <br><br>
+        <div class="actions">
+          <a class="btn btn-primary" href="index.html#play=ep02">استمع الآن</a>
+          <a class="btn btn-ghost" href="thumb-ep02.png.png" download>تحميل الصورة</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 03 -->
+    <article class="card">
+      <img src="thumb-ep03.png.png" alt="بين الإنعاش والإنقاذ – الحلقة 03">
+      <div class="body">
+        <span class="tag">الحلقة 03</span>
+        <h3 class="title">بين الإنعاش والإنقاذ</h3>
+        <p style="margin:0;color:#cfcfcf">بين الإنعاش والإنقاذ: نروي قصصاً من الطوارئ ونكشف كواليس العمل وتجارب الإلهام.</p>
+        <br><br>
+        <div class="actions">
+          <a class="btn btn-primary" href="index.html#play=ep03">استمع الآن</a>
+          <a class="btn btn-ghost" href="thumb-ep03.png.png" download>تحميل الصورة</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 04 -->
+    <article class="card">
+      <img src="thumb-ep04.png.png" alt="وراء أجنحة الطائرة – الحلقة 04">
+      <div class="body">
+        <span class="tag">الحلقة 04</span>
+        <h3 class="title">وراء أجنحة الطائرة</h3>
+        <p style="margin:0;color:#cfcfcf">وراء أجنحة الطائرة: نكتشف عالم فنيي الطيران ودقة العمل لضمان سلامة الرحلات</p>
+        <br><br>
+        <div class="actions">
+          <a class="btn btn-primary" href="index.html#play=ep04">استمع الآن</a>
+          <a class="btn btn-ghost" href="thumb-ep04.png.png" download>تحميل الصورة</a>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer>© بودكاست نَسَق 2025</footer>
+</body>
+</html>

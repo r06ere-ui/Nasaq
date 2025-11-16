@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>من نحن | بودكاست نَسَق</title>
+  <style>
+    :root{--bg:#17201c;--panel:#17201c;--text:#ecf0ec;--muted:#dcdfdc;--brand:#1f4b36;--accent:#d9cfb9;--r:20px}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,"Noto Sans Arabic",sans-serif}
+    .container{width:min(1100px,92%);margin-inline:auto}
+
+    /* Header */
+    header{position:sticky;top:0;z-index:10;background:linear-gradient(180deg,rgba(236,230,217,.95),rgba(236,230,217,.65));border-bottom:1px solid #d0cbc1}
+    .nav{display:flex;align-items:center;gap:14px;padding:10px 0}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800;color:#0f3a2b}
+    .logo img{width:50px;height:50px;object-fit:contain;border-radius:10px;background:#E9E3D6}
+    nav a{color:#0f3a2b;text-decoration:none;padding:8px 12px;border-radius:10px}
+    nav a:hover{background:rgba(31,75,54,.18)}
+
+    /* HERO */
+    .hero{margin:22px 0;background:var(--panel);border-radius:var(--r);overflow:hidden}
+    .hero-inner{display:grid;grid-template-columns:1fr .9fr;align-items:center;gap:20px;padding:24px}
+    h1,h2,h3{margin:0 0 10px}
+    p{margin:0 0 10px}
+    .muted{color:var(--muted)}
+
+    /* الصورة الثابتة بدل اللوحة الفارغة */
+    .hero-visual{
+      border-radius:14px;
+      overflow:hidden;
+      aspect-ratio:16/10;
+      background:#0f0f0f;
+      display:grid;place-items:center;
+      box-shadow:0 8px 24px rgba(0,0,0,.35);
+    }
+    .hero-visual img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:center;
+      display:block;
+    }
+
+    /* Cards & grids */
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+    .card{background:var(--panel);border-radius:16px;padding:18px}
+    .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+    .member{background:#121512;border-radius:14px;padding:14px}
+    .pill{display:inline-flex;align-items:center;gap:8px;background:var(--brand);color:#fff;border:none;border-radius:999px;padding:10px 16px;cursor:pointer;text-decoration:none}
+
+    /* Posters (Ad) slider */
+    .ad-block{margin:28px 0}
+    .ad-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+    .ad-head h2{margin:0}
+    .posters{
+      position:relative;border-radius:18px;overflow:hidden;background:#17201c;
+      display:flex;justify-content:center;align-items:center;
+    }
+    .posters-viewport{
+      direction:ltr;             /* مهم مع RTL */
+      display:flex;
+      width:100%;
+      will-change:transform;
+      transition:transform .6s ease;
+      gap:0;
+    }
+    .poster-slide{
+      margin:0 !important;
+      flex:0 0 100%;
+      display:flex;justify-content:center;align-items:center;
+    }
+    .poster-slide img{
+      width:auto; max-width:100%;
+      height:clamp(280px, 52vw, 640px);
+      object-fit:contain; display:block; margin:0 auto;
+      border-radius:12px; background:#E9E3D6;
+    }
+    .posters-arrow{position:absolute;top:50%;transform:translateY(-50%);
+      width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+      background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.35);color:#fff;
+      cursor:pointer;font-size:26px}
+    .posters-prev{inset-inline-start:12px}
+    .posters-next{inset-inline-end:12px}
+    .posters-dots{display:flex;gap:8px;justify-content:center;margin:10px 0}
+    .posters-dots .dot{width:10px;height:10px;border-radius:50%;background:#6f7d6f;cursor:pointer}
+    .posters-dots .dot.active{background:#d9cfb9}
+
+    footer{color:var(--muted);padding:40px 0;text-align:center}
+
+    @media (max-width:800px){
+      .hero-inner{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <div class="logo"><img src="logo.png.png" alt="الشعار"> بودكاست نَسَق</div>
+    <nav style="margin-inline-start:auto;display:flex;gap:14px;">
+      <a href="index.html">الرئيسية</a>
+            <a href="about.html" style="background:rgba(31,75,54,.18)">من نحن</a>
+      <a href="ads.html">الإعلانات</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <!-- الصورة الثابتة -->
+      <figure class="hero-visual">
+        <!-- غيّري الاسم poster02.png إلى logo.png إذا تبغين الشعار -->
+        <img src="poster02.png.png" alt="صورة بودكاست نَسَق">
+      </figure>
+
+      <div>
+        <h1>من نحن</h1>
+        <p class="muted">
+          نحن ست متدربات جمعنا الشغف وحب المعرفة لنطلق بودكاست <strong>نَسَق</strong>؛
+          مساحة ودّية نفتح فيها حوارات مع ضيوف من خلفيات مهنية وأكاديمية متنوعة،
+          يشاركوننا قصصهم وتجاربهم بلغة بسيطة وقريبة للجميع.
+        </p>
+        <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+          <a class="pill" href="index.html">استمعي للحلقات</a>
+          <a class="pill" style="background:#d9cfb9;color:#1a1a1a" href="ads.html">شاهدي إعلاناتنا</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- إعلان/بوستر داخل من نحن -->
+  <section class="ad-block">
+    <div class="ad-head">
+      <h2> </h2>
+      <a class="pill" style="background:#d9cfb9;color:#1a1a1a" href="ads.html">المزيد من الإعلانات</a>
+    </div>
+
+    <div class="posters" id="posters">
+      <div class="posters-viewport" id="postersViewport">
+        <figure class="poster-slide"><img src="poster01.png.png" alt="إعلان 1"></figure>
+        <figure class="poster-slide"><img src="poster02.png.png" alt="إعلان 2"></figure>
+      </div>
+      <button class="posters-arrow posters-prev" id="postersPrev" aria-label="السابق">‹</button>
+      <button class="posters-arrow posters-next" id="postersNext" aria-label="التالي">›</button>
+    </div>
+    <div class="posters-dots" id="postersDots"></div>
+  </section>
+
+  <!-- الرسالة والرؤية -->
+  <section class="grid-2">
+    <div class="card">
+      <h2>الرسالة</h2>
+      <p class="muted">تقديم محتوى يمزج بين المعرفة، الخبرة، والتجارب الإنسانية بلغة بسيطة وقريبة من الجميع.</p>
+    </div>
+    <div class="card">
+      <h2>الرؤية</h2>
+      <p class="muted">أن يكون "نسق" مساحة صوتية تطرح أفكارا متسقة وعميقة ،تُعزز الفهم ، وتربط المواضيع والأفكار بحيث التأمل والمعرفة</p>
+    </div>
+  </section>
+
+  <!-- الأهداف -->
+  <section class="card">
+    <h2>أهدافنا</h2>
+    <ul class="muted" style="margin:0;line-height:1.9">
+      <li>التميّز في الطرح وبناء هوية خاصة لـ«نَسَق».</li>
+      <li>الاستمرارية والتطوير برؤية طويلة المدى لإثراء الساحة الصوتية.</li>
+    </ul>
+  </section>
+
+  <!-- الفريق -->
+  <section style="margin:18px 0">
+    <h2>فريق نَسَق</h2>
+    <p class="muted">مجموعة متدربات يجمعهن الشغف بالمعرفة والحوار.</p>
+    <div class="team" style="margin-top:10px">
+      <div class="member"><strong>عضوة</strong><p class="muted"> رغد الرويلي</p></div>
+      <div class="member"><strong>عضوة</strong><p class="muted">ريماس المطيري </p></div>
+      <div class="member"><strong>عضوة</strong><p class="muted">غادة الحربي </p></div>
+      <div class="member"><strong>عضوة</strong><p class="muted">سجا الشمراني</p></div>
+      <div class="member"><strong>عضوة</strong><p class="muted">غدير القحطاني</p></div>
+      <div class="member"><strong>عضوة</strong><p class="muted"> ريم المطيري</p></div>
+    </div>
+  </section>
+
+  
+</main>
+
+<footer>© بودكاست نَسَق 2025</footer>
+
+<!-- سلايدر الإعلان -->
+<script>
+(function postersSlider(){
+  const viewport = document.getElementById('postersViewport');
+  const prev = document.getElementById('postersPrev');
+  const next = document.getElementById('postersNext');
+  const dotsWrap = document.getElementById('postersDots');
+  const posters = document.getElementById('posters');
+  const total = viewport.children.length;
+  let index = 0, timer;
+
+  dotsWrap.innerHTML = '';
+  for(let i=0;i<total;i++){
+    const d = document.createElement('span');
+    d.className = 'dot' + (i===0?' active':'');
+    d.addEventListener('click', ()=> go(i));
+    dotsWrap.appendChild(d);
+  }
+
+  function update(){
+    const w = posters.clientWidth;
+    viewport.style.transform = `translateX(${-index * w}px)`;
+    [...dotsWrap.children].forEach((n,i)=> n.classList.toggle('active', i===index));
+  }
+  function go(i){ index = (i+total)%total; update(); restart(); }
+  function nextSlide(){ go(index+1); }
+  function prevSlide(){ go(index-1); }
+
+  next.onclick = nextSlide;
+  prev.onclick = prevSlide;
+
+  function restart(){ clearInterval(timer); timer = setInterval(nextSlide, 5000); }
+  posters.addEventListener('mouseenter', ()=> clearInterval(timer));
+  posters.addEventListener('mouseleave', restart);
+  window.addEventListener('resize', update);
+  update();
+  restart();
+
+  let startX=null;
+  posters.addEventListener('touchstart', e=> startX = e.touches[0].clientX, {passive:true});
+  posters.addEventListener('touchend', e=>{
+    if(startX===null) return;
+    const dx = e.changedTouches[0].clientX - startX;
+    if(Math.abs(dx)>40) (dx<0? nextSlide(): prevSlide());
+    startX=null;
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
